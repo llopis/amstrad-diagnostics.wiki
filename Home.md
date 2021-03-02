@@ -8,8 +8,6 @@ There are four different binaries in a release package:
 * **AmstradDiag.dsk** - Disk image to run the tests from BASIC.
 
 ## TODO
-* Detect Plus range
-* C4CPC ROM
 * Better RAM tests
 * Detect addressing problems vs bit problems
 * Identify ROMs in more languages
