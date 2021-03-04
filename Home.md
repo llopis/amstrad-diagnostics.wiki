@@ -2,10 +2,11 @@ Welcome to the amstrad-diagnostics wiki!
 
 ## Release binaries
 There are four different binaries in a release package:
-* **AmstradDiagLower.rom** - Runs as lower ROM from ROM boards that allow lower ROM replacement (X-Mem) or burned on an EPROM and replacing the Amstrad ROM IC.
-* **AmstradDiagDandanator.rom** - Runs from a Dandanator as the test ROM. This is the recommended approach and gives you access to all the tests.
-* **AmstradDiagUpper.rom** - Runs as an upper ROM from most ROM boards (M4, etc).
+* **AmstradDiagLower.rom** - Runs as lower ROM from ROM boards that allow lower ROM replacement (Dandanator, X-Mem) or burned on an EPROM and replacing the Amstrad ROM IC.
+* **AmstradDiagUpper.rom** - Runs as an upper ROM from most ROM boards (M4, X-Mem, etc).
+* **AmstradDiag.cpr** - Cartridge image to run the tests from a cartridge or a cartridge emulator (C4CPC).
 * **AmstradDiag.dsk** - Disk image to run the tests from BASIC.
+
 
 ## TODO
 * Better RAM tests
@@ -13,7 +14,6 @@ There are four different binaries in a release package:
 * Identify ROMs in more languages
 * Different IC numbers if detecting CRTC 4?
 * Sound tests
-* Keyboard and joystick tests
 * Disk controller tests
 * Soak test
 
