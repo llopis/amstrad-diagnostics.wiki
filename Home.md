@@ -55,5 +55,4 @@ Right now only CRT controller type is printed.
 * Different IC numbers if detecting CRTC 4?
 * Sound tests
 * Disk controller tests
-* Soak test
 
