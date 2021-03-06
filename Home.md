@@ -9,8 +9,31 @@ When the diagnostics ROM starts, it does a test of the lower RAM. You may see so
 
 Each bar corresponds to one data bit. Green bars mean that bit passed all the tests, red bars that it failed. Usually each bit corresponds to a different RAM IC, so that tells you which ones need replacing.
 
-TODO: IC table
+Use the table corresponding to your model to know which IC needs to be replaced:
 
+**CPC 464 and CPC 664**
+| Bit | IC  |
+| --- |:---:|
+| 0   | 120 |
+| 1   | 119 |
+| 2   | 118 |
+| 3   | 117 |
+| 4   | 121 |
+| 5   | 122 |
+| 6   | 123 |
+| 7   | 124 |
+
+**CPC 6128**
+| Bit | IC  |
+| --- |:---:|
+| 0   | 127 |
+| 1   | 128 |
+| 2   | 129 |
+| 3   | 130 |
+| 4   | 131 |
+| 5   | 132 |
+| 6   | 133 |
+| 7   | 134 |
 ### Upper RAM
 The diagnostics program tries to find all available upper RAM up to 512KB. It displays graphically the different banks and blocks and performs a test on them to make sure the memory works correctly.
 
