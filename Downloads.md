@@ -5,4 +5,4 @@ There are four different binaries in a release package:
 * **AmstradDiag.cpr** - Cartridge image to run the tests from a cartridge or a cartridge emulator (C4CPC).
 * **AmstradDiag.dsk** - Disk image to run the tests from BASIC.
 
-You can download the zip file containing all those builds in the Releases section.
+You can download the zip file containing all those builds in the [Releases section](https://github.com/llopis/amstrad-diagnostics/releases).
