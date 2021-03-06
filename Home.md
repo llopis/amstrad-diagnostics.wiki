@@ -43,7 +43,18 @@ If an error is detected, the failing bits are listed so you can find the ICs tha
 
 ![image](https://raw.githubusercontent.com/llopis/amstrad-diagnostics/main/images/UpperRAMFailure.png)
 
-TODO: IC table
+The following table shows which IC is associated with each bit:
+**CPC 6128**
+| Bit | IC  |
+| --- |:---:|
+| 0   | 119 |
+| 1   | 120 |
+| 2   | 121 |
+| 3   | 122 |
+| 4   | 123 |
+| 5   | 124 |
+| 6   | 125 |
+| 7   | 126 |
 
 The program also checks if the "C3" memory configuration is supported with that upper RAM (some expansion don't support it correctly).
 
