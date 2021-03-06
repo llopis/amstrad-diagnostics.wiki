@@ -56,7 +56,7 @@ The following table shows which IC is associated with each bit:
 | 6   | 125 |
 | 7   | 126 |
 
-The program also checks if the "C3" memory configuration is supported with that upper RAM (some expansion don't support it correctly).
+The program also checks if the ["C3" memory configuration](http://norecess.cpcscene.net/advancedmemoryusage.html) is supported with that upper RAM (some expansion don't support it correctly).
 
 ### ROM Tests
 The program will access the system ROMs and make sure they match known ones. This is useful to detect if there's a corrupt ROM preventing the system from working correctly.
