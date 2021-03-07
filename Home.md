@@ -64,6 +64,13 @@ The following table shows which IC is associated with each bit:
 | 6   | 125 |
 | 7   | 126 |
 
+**6128 Plus**
+| Bit | IC  |
+| --- |:---:|
+| 0-3   | IC112 |
+| 4-7   | IC113 |
+
+
 The program also checks if the ["C3" memory configuration](http://norecess.cpcscene.net/advancedmemoryusage.html) is supported with that upper RAM (some expansion don't support it correctly).
 
 ### ROM Tests
