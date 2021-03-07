@@ -98,7 +98,6 @@ Right now only CRT controller type is printed.
 * Better RAM tests
 * Detect addressing problems vs bit problems
 * Identify ROMs in more languages
-* Different IC numbers if detecting CRTC 4?
 * Sound tests
 * Disk controller tests
 
