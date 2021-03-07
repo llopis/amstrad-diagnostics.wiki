@@ -3,7 +3,11 @@ Welcome to the amstrad-diagnostics wiki!
 ## Tests
 
 ### Lower RAM
-When the diagnostics ROM starts, it does a test of the lower RAM. You may see some flashing on the screen while that's happening. If it passes, it presents the test menu. Otherwise you'll get a screen like this:
+When the diagnostics ROM starts, it does a test of the lower RAM. You may see some flashing on the screen while that's happening. If it passes, it presents the test menu. 
+
+![image](https://raw.githubusercontent.com/llopis/amstrad-diagnostics/main/images/LowRAMTest.gif)
+
+Otherwise you'll get a screen like this:
 
 ![image](https://raw.githubusercontent.com/llopis/amstrad-diagnostics/main/images/LowerRAMFailure.png)
 
