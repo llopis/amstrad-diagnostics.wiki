@@ -52,6 +52,7 @@ If an error is detected, the failing bits are listed so you can find the ICs tha
 ![image](https://raw.githubusercontent.com/llopis/amstrad-diagnostics/main/images/UpperRAMFailure.png)
 
 The following table shows which IC is associated with each bit:
+
 **CPC 6128**
 | Bit | IC  |
 | --- |:---:|
