@@ -14,26 +14,34 @@ Use the table corresponding to your model to know which IC needs to be replaced:
 **CPC 464 and CPC 664**
 | Bit | IC  |
 | --- |:---:|
-| 0   | 120 |
-| 1   | 119 |
-| 2   | 118 |
-| 3   | 117 |
-| 4   | 121 |
-| 5   | 122 |
-| 6   | 123 |
-| 7   | 124 |
+| 0   | IC120 |
+| 1   | IC119 |
+| 2   | IC118 |
+| 3   | IC117 |
+| 4   | IC121 |
+| 5   | IC122 |
+| 6   | IC123 |
+| 7   | IC124 |
 
 **CPC 6128**
 | Bit | IC  |
 | --- |:---:|
-| 0   | 127 |
-| 1   | 128 |
-| 2   | 129 |
-| 3   | 130 |
-| 4   | 131 |
-| 5   | 132 |
-| 6   | 133 |
-| 7   | 134 |
+| 0   | IC127 |
+| 1   | IC128 |
+| 2   | IC129 |
+| 3   | IC130 |
+| 4   | IC131 |
+| 5   | IC132 |
+| 6   | IC133 |
+| 7   | IC134 |
+
+**464 Plus, 6128 Plus and GX4000**
+| Bit | IC  |
+| --- |:---:|
+| 0-3   | IC110 |
+| 4-7   | IC111 |
+
+
 ### Upper RAM
 The diagnostics program tries to find all available upper RAM up to 512KB. It displays graphically the different banks and blocks and performs a test on them to make sure the memory works correctly.
 
