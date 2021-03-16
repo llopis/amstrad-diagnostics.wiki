@@ -47,9 +47,13 @@ Use the table corresponding to your model to know which IC needs to be replaced:
 
 
 ### Upper RAM
-The diagnostics program tries to find all available upper RAM up to 512KB. It displays graphically the different banks and blocks and performs a test on them to make sure the memory works correctly.
+The diagnostics program tries to find all available upper RAM up to 4MB. It displays graphically the different banks and performs a test on them to make sure the memory works correctly.
 
 ![image](https://raw.githubusercontent.com/llopis/amstrad-diagnostics/main/images/UpperRAMTest.gif)
+
+This is a successful upper RAM test with an expansion of 512KB.
+
+![image](https://raw.githubusercontent.com/llopis/amstrad-diagnostics/main/images/UpperRAMSuccess.png)
 
 If an error is detected, the failing bits are listed so you can find the ICs that could be causing that.
 
